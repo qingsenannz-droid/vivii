@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vivian Antonio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="page">
+    <header class="top-bar">
+      <div class="logo">VA</div>
+      <nav class="nav-links" aria-label="Quick sections">
+        <button class="nav-link is-active" data-section="films">Film</button>
+        <button class="nav-link" data-section="music">Music</button>
+        <button class="nav-link" data-section="sports">Sport</button>
+      </nav>
+    </header>
+
+    <main class="main">
+      <section class="intro">
+        <p class="intro-tag">self intro</p>
+        <h1 class="intro-name">Vivian<br>Antonio</h1>
+        <p class="intro-line">Top all Spider‑Man. Watches a little bit of everything. Always finds fellow fans.</p>
+      </section>
+
+      <section class="panel">
+        <div class="panel-header">
+          <p class="panel-label">now playing</p>
+          <div class="panel-pills">
+            <button class="pill is-active" data-section="films">screen</button>
+            <button class="pill" data-section="music">sound</button>
+            <button class="pill" data-section="sports">track</button>
+          </div>
+        </div>
+
+        <div class="panel-body">
+          <article class="card card--films is-visible" data-section-content="films">
+            <h2 class="card-title">Film & series</h2>
+            <p class="card-line">Top: all <span class="accent">Spider‑Man</span>.</p>
+            <p class="card-line">Mainly: Kingsman, My Mistake, Megan’s series, Marvel, The Hunger Games, Yes, Prime Minister.</p>
+            <p class="card-line">Also: every hot musical on the timeline.</p>
+          </article>
+
+          <article class="card card--music" data-section-content="music">
+            <h2 class="card-title">Music</h2>
+            <p class="card-line">Top singers: <span class="accent">Bad Bunny</span>.</p>
+            <p class="card-line">Vibes: house, R&amp;B, various English tracks.</p>
+            <p class="card-line">Mostly tuned to Spanish‑speaking regions.</p>
+          </article>
+
+          <article class="card card--sports" data-section-content="sports">
+            <h2 class="card-title">Motorsport</h2>
+            <p class="card-line">Watches all kinds of sport, mainly motorsports.</p>
+            <p class="card-line">Riders watched: <span class="accent">#81 · #93 · #14</span>.</p>
+            <p class="card-line">Rule: watch the race first, then the rider.</p>
+          </article>
+        </div>
+
+        <footer class="panel-footer">
+          <p class="hint">tap · hover · press 1 / 2 / 3</p>
+        </footer>
+      </section>
+    </main>
+
+    <footer class="bottom-bar">
+      <p class="bottom-label">short version only</p>
+      <div class="dots" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
